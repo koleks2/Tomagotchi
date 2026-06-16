@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Tomagotchi.vcxproj" Id="8ea979a0-e453-4e7f-82c5-c1b862b13469" />
+</Solution>
